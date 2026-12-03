@@ -75,7 +75,7 @@
   function alusta(){
     // vanha ilmoitus pois, jos se on vielä sivulla
     var vanha=document.getElementById('cookie'); if(vanha) vanha.remove();
-    document.querySelectorAll('[data-evasteet]').forEach(function(a){ a.addEventListener('click',function(e){ e.preventDefault(); avaa(); }); });
+    document.addEventListener('click',function(e){ var a=e.target.closest&&e.target.closest('[data-evasteet]'); if(a){ e.preventDefault(); avaa(); } });
     var v=lue();
     if(v==='kylla') lataaGA();
     else if(v!=='ei') setTimeout(avaa,1200);
