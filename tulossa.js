@@ -2,7 +2,7 @@
    Päälle/pois: muuta TULOSSA_PAALLA. Esikatselu ohi näkymän: lisää osoitteeseen ?esikatselu=1
    (muistetaan tässä selaimessa, poisto ?esikatselu=0). Odotuslista ja tietosuoja/ehdot eivät lataa tätä tiedostoa. */
 (function () {
-  var TULOSSA_PAALLA = true;
+  var TULOSSA_PAALLA = false;
   if (!TULOSSA_PAALLA) return;
 
   var KEY = 'rs-esikatselu';
